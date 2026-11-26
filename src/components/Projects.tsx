@@ -57,7 +57,7 @@ const Projects = () => {
                     transition={{ duration: 0.6 }}
                     className="flex items-center gap-4 mb-16"
                 >
-                    <span className="text-primary font-display text-lg">01</span>
+                    <span className="text-primary font-display text-lg">02</span>
                     <h2 className="section-heading">Selected Work</h2>
                     <div className="flex-1 decorative-line" />
                 </motion.div>

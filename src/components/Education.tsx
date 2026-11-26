@@ -30,7 +30,7 @@ const Education = () => {
           transition={{ duration: 0.6 }}
           className="flex items-center gap-4 mb-16"
         >
-          <span className="text-primary font-display text-lg">04</span>
+          <span className="text-primary font-display text-lg">05</span>
           <h2 className="section-heading">Education</h2>
           <div className="flex-1 decorative-line" />
         </motion.div>
@@ -46,7 +46,7 @@ const Education = () => {
               transition={{ duration: 0.5, delay: index * 0.15 }}
               className="flex gap-6 items-start"
             >
-              <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
+              <div className="flex-shrink-0 w-12 h-12 bg-secondary flex items-center justify-center">
                 <GraduationCap className="w-6 h-6 text-primary" />
               </div>
               <div className="flex-1">

@@ -4,22 +4,8 @@ import { ArrowDown } from "lucide-react";
 const Hero = () => {
   return (
     <section className="relative min-h-screen flex flex-col justify-center px-6 md:px-12 lg:px-24 overflow-hidden">
-      {/* Decorative elements */}
-      <motion.div
-        initial={{ opacity: 0, scale: 0 }}
-        animate={{ opacity: 0.4, scale: 1 }}
-        transition={{ duration: 1.2, delay: 0.5 }}
-        className="absolute top-20 right-10 md:right-32 w-32 h-32 md:w-48 md:h-48 rounded-full bg-primary/10 blur-3xl"
-      />
-      <motion.div
-        initial={{ opacity: 0, scale: 0 }}
-        animate={{ opacity: 0.3, scale: 1 }}
-        transition={{ duration: 1.2, delay: 0.8 }}
-        className="absolute bottom-32 left-10 w-24 h-24 md:w-40 md:h-40 rounded-full bg-secondary blur-2xl"
-      />
-
       {/* Main content */}
-      <div className="max-w-5xl mx-auto w-full">
+      <div className="max-w-6xl mx-auto w-full">
         {/* Intro line */}
         <motion.div
           initial={{ opacity: 0, x: -20 }}
@@ -40,7 +26,7 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.3 }}
             className="display-heading mb-8"
           >
-            <div className="flex flex-col sm:flex-row items-center gap-6">
+            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
               <div className="flex flex-col items-start">
                 <span className="block">Himanshu</span>
                 <span className="block text-primary">Pragyan</span>
@@ -48,8 +34,7 @@ const Hero = () => {
               <img
                 src="/profile.jpeg"
                 alt="Profile"
-                className="w-40 h-40 ml-8 sm:w-40 sm:h-40 rounded-full object-cover border-4 border-primary shadow-lg transition-all duration-300"
-                style={{ boxShadow: "0 8px 32px rgba(0,0,0,0.12)" }}
+                className="w-32 h-32 sm:w-40 sm:h-40 sm:ml-4 object-cover border border-foreground grayscale"
               />
             </div>
           </motion.h1>

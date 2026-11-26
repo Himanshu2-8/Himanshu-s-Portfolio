@@ -72,8 +72,8 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       fontFamily: {
-        display: ['Space Grotesk', 'sans-serif'],
-        body: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['JetBrains Mono', 'monospace'],
+        body: ['JetBrains Mono', 'monospace'],
       },
       boxShadow: {
         soft: "var(--shadow-soft)",

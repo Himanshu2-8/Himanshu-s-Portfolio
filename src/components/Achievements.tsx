@@ -36,7 +36,7 @@ const Achievements = () => {
           transition={{ duration: 0.6 }}
           className="flex items-center gap-4 mb-16"
         >
-          <span className="text-primary font-display text-lg">03</span>
+          <span className="text-primary font-display text-lg">04</span>
           <h2 className="section-heading">Achievements</h2>
           <div className="flex-1 decorative-line" />
         </motion.div>
@@ -50,9 +50,9 @@ const Achievements = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="p-6 rounded-2xl bg-card border border-border hover:border-primary/30 transition-all duration-300 group"
+              className="p-6 bg-card border border-border hover:border-foreground transition-colors duration-300 group"
             >
-              <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
+              <div className="w-12 h-12 bg-secondary flex items-center justify-center mb-4 group-hover:bg-muted transition-colors">
                 <achievement.icon className="w-6 h-6 text-primary" />
               </div>
               <h3 className="font-display text-lg font-semibold mb-2">

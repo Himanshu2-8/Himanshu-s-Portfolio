@@ -46,15 +46,15 @@ const Navbar = () => {
         <AnimatePresence>
             {isVisible && (
                 <motion.nav
-                    initial={{ y: -100, x: "-50%", opacity: 0 }}
-                    animate={{ y: 0, x: "-50%", opacity: 1 }}
-                    exit={{ y: -100, x: "-50%", opacity: 0 }}
+                    initial={{ y: -100, opacity: 0 }}
+                    animate={{ y: 0, opacity: 1 }}
+                    exit={{ y: -100, opacity: 0 }}
                     transition={{ duration: 0.3 }}
-                    className="fixed top-6 left-1/2 w-[70%] max-w-5xl z-50"
+                    className="fixed top-0 left-0 w-full z-50"
                 >
-                    <div className="relative group rounded-full p-[1px] bg-gradient-to-r from-transparent via-primary/20 to-transparent">
-                        <div className="bg-background/70 backdrop-blur-xl border border-white/10 shadow-lg rounded-full px-8 py-4 flex items-center justify-between transition-all duration-300 hover:shadow-primary/5 hover:border-primary/20">
-                            <div className="flex w-full justify-around items-center">
+                    <div className="bg-background/95 backdrop-blur border-b border-border">
+                        <div className="max-w-6xl mx-auto px-6 md:px-12 lg:px-24 py-3 flex items-center justify-end">
+                            <div className="flex w-full sm:w-auto justify-between sm:justify-end sm:gap-6 items-center">
                                 {links.map((link) => (
                                     <Tooltip key={link.name} delayDuration={0}>
                                         <TooltipTrigger asChild>
@@ -62,10 +62,11 @@ const Navbar = () => {
                                                 href={link.url}
                                                 target="_blank"
                                                 rel="noreferrer"
-                                                className="text-muted-foreground hover:text-primary transition-all duration-300 hover:-translate-y-1 hover:scale-110 p-2"
+                                                className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors p-2"
                                                 aria-label={link.name}
                                             >
-                                                <link.icon className="w-6 h-6" strokeWidth={1.5} />
+                                                <link.icon className="w-4 h-4" strokeWidth={1.5} />
+                                                <span className="hidden md:inline text-xs">{link.name}</span>
                                             </a>
                                         </TooltipTrigger>
                                         <TooltipContent side="bottom" className="text-xs">
