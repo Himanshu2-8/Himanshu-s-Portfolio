@@ -3,6 +3,17 @@ import { ExternalLink, Github } from "lucide-react";
 
 const projects = [
     {
+        title: "Huddle",
+        period: "Dec 2026",
+        description:
+            "Peer-to-peer ephemeral voice-room web application built with WebRTC mesh networking for multi-user audio calls, microphone mute controls, and live stream playback. Powered by a Node.js, Express, and Socket.IO signaling server with host-moderated join approvals and automatic 10-minute room expiration.",
+        tech: ["React", "TypeScript", "WebRTC", "Socket.IO", "Express", "Tailwind CSS"],
+        links: {
+            github: "https://github.com/Himanshu2-8/huddle",
+            website: "https://huddle-ui-h5rf.onrender.com",
+        },
+    },
+    {
         title: "Explore",
         period: "June 2026",
         description:
@@ -13,16 +24,6 @@ const projects = [
         },
     },
     {
-        title: "Ingressly",
-        period: "April 2026",
-        description:
-            "Scalable multi-tenant reverse proxy server that dynamically routes requests from custom subdomains to user-defined backend services. Implemented distributed rate limiting with Redis and secure API key-based validation with optimized lookup strategies.",
-        tech: ["Java", "Spring Boot", "Redis", "Docker"],
-        links: {
-            github: "https://github.com/Himanshu2-8/Ingressly",
-        },
-    },
-    {
         title: "ClickPic",
         period: "Jan 2026",
         description:
@@ -30,17 +31,6 @@ const projects = [
         tech: ["TypeScript", "Express", "Prisma"],
         links: {
             website: "https://clickpic-alpha.vercel.app/",
-        },
-    },
-    {
-        title: "Huddle",
-        period: "Dec 2026",
-        description:
-            "Peer-to-peer ephemeral voice-room web application built with WebRTC mesh networking for multi-user audio calls, microphone mute controls, and live stream playback. Powered by a Node.js, Express, and Socket.IO signaling server with host-moderated join approvals and automatic 10-minute room expiration.",
-        tech: ["React", "TypeScript", "WebRTC", "Socket.IO", "Express", "Tailwind CSS"],
-        links: {
-            github: "https://github.com/Himanshu2-8/huddle",
-            website: "https://huddle-ui-h5rf.onrender.com",
         },
     },
 ];

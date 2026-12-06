@@ -7,9 +7,9 @@ const experience = [
     period: "Sep 2026 – Present",
     location: "Delhi, India",
     contributions: [
-      "Implemented a secure OAuth-based authentication flow with CSRF validation, token persistence, and session restoration, enabling seamless sign-in across macOS and Windows clients.",
-      "Developed a timed assessment module with scheduled content unlocking, live countdowns, anti-copy enforcement, and a webcam-based proctoring layer for remote evaluations.",
-      "Built a cross-platform auto-update pipeline with real-time status updates in the UI and platform-specific installers, enabling automatic download and installation of production releases.",
+      "Engineered core desktop workflows in Navic (Electron, React), implementing a custom-protocol and local-server OAuth flow with CSRF validation and session persistence, alongside an in-app auto-update pipeline (electron-updater) for macOS and Windows (dmg/msi) releases.",
+      "Built a proctored assessment and notification module in Navic featuring scheduled task unlocking, live countdowns, webcam proctoring, pdfjs-dist rendering, and system-tray/OS notifications backed by local payload caching and GA4 event tracking.",
+      "Developed the Notification Management System desktop tool (Electron, React, MUI, JSON Forms) to fetch, edit, and validate multi-region notification schemas across dev/production environments, caching assets locally, pruning orphaned files, and exporting deployment-ready ZIP bundles.",
     ],
   },
 ];
