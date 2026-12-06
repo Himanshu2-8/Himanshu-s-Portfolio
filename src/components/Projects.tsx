@@ -33,14 +33,14 @@ const projects = [
         },
     },
     {
-        title: "Hoop",
-        period: "Oct 2025",
+        title: "Huddle",
+        period: "Dec 2026",
         description:
-            "Full-stack multiplayer sports quiz platform where players create or join game rooms and compete in real-time. Features live synchronization using Socket.io, responsive React frontend and dynamicc question generation using AI.",
-        tech: ["TypeScript", "Express", "React", "Socket.io"],
+            "Peer-to-peer ephemeral voice-room web application built with WebRTC mesh networking for multi-user audio calls, microphone mute controls, and live stream playback. Powered by a Node.js, Express, and Socket.IO signaling server with host-moderated join approvals and automatic 10-minute room expiration.",
+        tech: ["React", "TypeScript", "WebRTC", "Socket.IO", "Express", "Tailwind CSS"],
         links: {
-            github: "https://github.com/Himanshu2-8/Hoop-backend",
-            website: "https://hoop-ui.vercel.app",
+            github: "https://github.com/Himanshu2-8/huddle",
+            website: "https://huddle-ui-h5rf.onrender.com",
         },
     },
 ];
