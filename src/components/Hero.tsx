@@ -5,13 +5,13 @@ const Hero = () => {
   return (
     <section className="relative min-h-screen flex flex-col justify-center px-6 md:px-12 lg:px-24 overflow-hidden">
       {/* Main content */}
-      <div className="max-w-6xl mx-auto w-full">
+      <div className="max-w-6xl mx-auto w-full flex flex-col items-center text-center">
         {/* Intro line */}
         <motion.div
-          initial={{ opacity: 0, x: -20 }}
-          animate={{ opacity: 1, x: 0 }}
+          initial={{ opacity: 0, y: -10 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="flex items-center gap-3 mb-6"
+          className="flex items-center justify-center gap-3 mb-6"
         >
           <span className="accent-dot" />
           <span className="text-muted-foreground font-medium tracking-wide uppercase text-sm">
@@ -26,8 +26,8 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.3 }}
             className="display-heading mb-8"
           >
-            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
-              <div className="flex flex-col items-start">
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
+              <div className="flex flex-col items-center sm:items-start">
                 <span className="block">Himanshu</span>
                 <span className="block text-primary">Pragyan</span>
               </div>
@@ -44,7 +44,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.6 }}
-          className="body-text max-w-xl mb-12"
+          className="body-text max-w-xl mx-auto mb-12"
         >
           Computer Science Engineering undergraduate specializing in{" "}
           <span className="text-foreground font-medium">AI/ML</span>, crafting
@@ -57,7 +57,7 @@ const Hero = () => {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.8 }}
-          className="flex items-center gap-2 text-muted-foreground"
+          className="flex items-center justify-center gap-2 text-muted-foreground"
         >
           <span className="w-4 h-px bg-border" />
           <span className="text-sm">New Delhi, India</span>

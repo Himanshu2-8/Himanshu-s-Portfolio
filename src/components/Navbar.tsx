@@ -53,8 +53,8 @@ const Navbar = () => {
                     className="fixed top-0 left-0 w-full z-50"
                 >
                     <div className="bg-background/95 backdrop-blur border-b border-border">
-                        <div className="max-w-6xl mx-auto px-6 md:px-12 lg:px-24 py-3 flex items-center justify-end">
-                            <div className="flex w-full sm:w-auto justify-between sm:justify-end sm:gap-6 items-center">
+                        <div className="max-w-6xl mx-auto px-6 md:px-12 lg:px-24 py-3 flex items-center justify-center">
+                            <div className="flex w-full sm:w-auto justify-between sm:justify-center sm:gap-6 items-center">
                                 {links.map((link) => (
                                     <Tooltip key={link.name} delayDuration={0}>
                                         <TooltipTrigger asChild>
